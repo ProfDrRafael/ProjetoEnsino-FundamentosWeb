@@ -1,0 +1,30 @@
+p {
+	color: hsl(42, 90%, 50%);
+}
+
+#titulo_secundario {
+	font-family: "Comic Sans MS";
+	color: hsla(180, 100%, 50%, 0.9);
+}
+
+.direita {
+	text-align: right;
+	background-color: rgba(0, 255, 0, 0.8);
+}
+
+.centro {
+	text-align: center;
+	background-color: rgb(100, 100, 100);
+}
+
+.fundoAmarelo {
+	background-color: yellow;
+}
+
+div h3 {
+	color: #FFFFFF;
+}
+
+h4, b, .direita {
+	color: lawngreen;
+}

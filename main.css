@@ -1,0 +1,29 @@
+h2 {
+	color : red;
+	background : yellow;
+}
+
+#titulo_principal {
+	color:  purple;
+	font-family: "Comic Sans MS";
+}
+
+.direita {
+	text-align: right;
+}
+
+.centro {
+	text-align: center;
+}
+
+.fundoAmarelo {
+	background-color: yellow;
+}
+
+div h3 {
+	color:  blue;
+}
+
+h4, b {
+	color:  hsl(300, 100%, 30%)
+}

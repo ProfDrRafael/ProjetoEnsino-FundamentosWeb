@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Formulário de Cadastro</title>
+</head>
+<body>
+	<h1>Cadastro de Usuário</h1>
+	<form method="get" action="">
+		<fieldset>
+			<legend>Dados Pessoais</legend>
+			<label>
+				Nome:
+				<input type="text" name="nome" placeholder="Insira o seu nome completo">
+			</label>
+			<br>
+			<label>Senha:
+				<input type="password" name="senha">			
+			</label>
+			<br>
+			<label>Confirmar senha:
+				<input type="password" name="senha2">			
+			</label>
+			<br>
+			<label for="idade">Idade:</label>
+			<input type="number" name="idade" id="idade">
+			<br>
+			<label>Sexo:</label>
+				<input type="radio" name="sexo" value="masculino"><label>Masculino</label>
+				<input type="radio" name="sexo" value="feminino" checked><label>Feminino</label>		
+			<br>
+			<label>Secreto:
+				<input type="hidden" name="secreto" value="secreto">
+			</label>
+			<br>
+			<label>Foto:
+				<input type="file" name="foto">
+			</label>
+			<br>
+			<label>
+				Telefone: 
+				<input type="tel" name="telefone">
+			<br>	
+			</label>
+				Buscar:
+				<input type="search" name="buscar">
+			</label>
+			<br>
+			<label>
+				E-mail:
+				<input type="email" name="e-mail" required>
+			</label>
+		</fieldset>
+		<fieldset>
+			<legend>Complementares</legend>
+			<label>
+				URL:
+				<input type="url" name="url">
+			</label>
+			<br>	
+			<label>
+				Escolha uma cor:
+				<input type="color" name="cor">
+			</label>
+			<br>
+			<label>
+				Intervalo:
+				<input type="range" name="intervalo">
+			</label>
+			<br>
+			<label>Deseja receber e-mails promocionais?
+				<input type="checkbox" name="promocional" value="sim" checked>
+			</label>
+			<br>
+			<label>Estado Civil:
+				<select name="estado_civil">
+					<optgroup label="Sozinho">
+						<option value="solteiro">Solteiro</option>
+						<option value="divorciado">Divorciado</option>
+					</optgroup>
+					<optgroup label="Casal">
+						<option value="uniao">União Estável</option>	
+						<option value="casado" selected>Casado</option>	
+					</optgroup>			
+				</select>
+			</label>
+			<br>
+			<label>Grau de Instrução:
+				<input list="grau" id="gi" name="gi">
+				<datalist id="grau">
+					<option value="ef">Ensino Fundamental</option>
+					<option value="em">Ensino Médio</option>
+					<option value="es">Ensino Superior</option>
+					<option value="esp">Especialização</option>
+					<option value="me">Mestrado</option>
+					<option value="dr">Doutorado</option>
+				</datalist>
+			</label>
+		</fieldset>
+		<fieldset>
+			<legend>Calendário</legend>
+			<label>Data:
+				<input type="date" name="data" disabled>
+			</label>
+			<br>
+			<label>Data Hora Local:
+				<input type="datetime-local" name="data_local">
+			</label>
+			<br>
+			<label>Mes:
+				<input type="month" name="mes">
+			</label>
+			<br>
+			<label>Semana:
+				<input type="week" name="semana">
+			</label>
+			<br>
+			<label>Hora:
+				<input type="time" name="hora">
+			</label>
+			<br>
+		</fieldset>
+		
+		<label>Observações:
+			<textarea name="observacoes" cols="40" rows="10"></textarea>
+		</label>
+		<br>
+		<button type="button">Genérico</button>
+		<button type="submit">Cadastrar</button>
+		<button type="reset">Limpar</button>
+	</form>
+</body>
+</html>

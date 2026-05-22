@@ -1,0 +1,71 @@
+/*div {
+	background-color: green;
+	position: relative;
+}
+
+h1 {
+	background-color: blue;
+}
+
+div p {
+	background-color: purple;
+	position: fixed;
+	bottom: 0;
+	left: 0;
+	margin: 0;
+	top: 100px;
+}
+
+a {
+	background-color: black;
+}*/
+
+/*div {
+	width: 200px;
+	height: 200px;
+	position: absolute;
+}*/
+
+/*#um {
+	background-color: blue;
+	z-index: 3;
+	top: 10px;
+}
+
+#dois {
+	background-color: red;
+	z-index: 2;
+	top: 20px;
+}
+
+#tres {
+	background-color: grey;
+	z-index: 4;
+	top: 30px;
+}*/
+
+#container {
+	background-color: grey;
+}
+
+#container:after{
+	display: block;
+	content: "";
+	clear:  both;
+}
+
+#um {
+	background-color: orange;
+	width: 120px;
+	float: left;
+}
+
+#dois {
+	background-color: blueviolet;
+	width: 120px;
+	float: right;
+}
+
+#tres {
+	background-color: darkred;
+}

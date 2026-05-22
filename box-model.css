@@ -1,0 +1,32 @@
+/*div {
+	border: 10px solid #0F0;
+	padding: 5px;
+	margin: 2px 6px 3px 5px;
+	width: 80px;
+}*/
+
+/*SELETOR UNIVERSAL*/
+* {
+	box-sizing: border-box;
+}
+
+div {
+	width: 200px;
+	height: 200px;
+}
+
+span {
+	border: 5px dashed #F00;
+	margin: 10px;
+}
+
+#um {
+	background-color: #00F;
+	border: 15px dashed #000;
+
+}
+
+#dois {
+	background-color: #0F0;
+	border: 5px solid #000;
+}
